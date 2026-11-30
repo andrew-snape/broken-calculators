@@ -10,11 +10,8 @@ var sceneLevels = function(p) {
   var progressDiv;
   var progressBarDiv;
 
-  p.preload = function() {
-    myFont = p.loadFont("assets/GlacialIndifference-Regular.otf");
-  };
-
-  p.setup = function() {
+  p.setup = async function() {
+    myFont = await p.loadFont("assets/GlacialIndifference-Regular.otf");
     p.createCanvas(p.windowWidth, p.windowHeight);
     p.background('#f5f7fa');
 
